@@ -2,22 +2,50 @@
   {
     "id": 1,
     "title": "Notebook Metropolis",
-    "description": "",
-    "technologies": ["Ruby on Rails, JavaScript, HTML, CSS"],
-    "featured": true
+    "description": "A city-builder inspired note-taking app I developed during my coding bootcamp. Users can organize and explore their notes through interactive buildings and rooms, search for information, and interact with an AI assistant.",
+    "category": "Bootcamp",
+    "technologies": ["Ruby on Rails", "JavaScript", "HTML", "CSS"],
+    "image": "notebook-metropolis.png",
+    "imageAlt": "Notebook Metropolis Logo",
+    "githubUrl": "https://github.com/ryo-masago/notebook-metropolis",
+    "liveUrl": "https://www.notebookmetropolis.com/"
   },
   {
     "id": 2,
     "title": "Dishback",
     "description": "A personal food log to keep track of dishes and serving history.",
-    "technologies": ["React, TypeScript, HTML, CSS"],
-    "featured": true
+    "category": "Personal",
+    "technologies": ["React", "TypeScript", "HTML", "CSS"],
+    "image": "",
+    "imageAlt": "Screenshot of Dishback Application",
+    "githubUrl": "https://github.com/ryo-masago/dishback"
   },
   {
     "id": 3,
     "title": "CS601 Newsletter Form",
     "description": "An interactive web form with client-side validation.",
-    "technologies": ["JavaScript, HTML, CSS"],
-    "featured": true
+    "category": "Academic",
+    "technologies": ["JavaScript", "HTML", "CSS"],
+    "image": "newsletter-form.png",
+    "imageAlt": "Screenshot of CS601 Newsletter Form"
+  },
+  {
+    "id": 4,
+    "title": "AI Tutor Assistant",
+    "description": "An interactive web form with client-side validation.",
+    "category": "Academic",
+    "technologies": ["JavaScript", "HTML", "CSS"],
+    "image": "ai-tutor-assistant.png",
+    "imageAlt": "Screenshot of AI Tutor Assistant Application",
+    "githubUrl": "https://github.com/ryo-masago/ai-tutor-assistant"
+  },
+  {
+    "id": 5,
+    "title": "CS601 NFL Drag-and-Drop",
+    "description": "An interactive application that retrieves data from a JSON file and implements the HTML5 Drag-and-Drop API.",
+    "category": "Academic",
+    "technologies": ["JavaScript", "HTML", "CSS", "JSON"],
+    "image": "nfl-drag-and-drop.png",
+    "imageAlt": "Screenshot of CS601 NFL Drag-and-Drop"
   }
 ]
