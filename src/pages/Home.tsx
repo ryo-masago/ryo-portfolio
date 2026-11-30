@@ -3,7 +3,7 @@ import "./Home.css";
 import homeImage from "../assets/home-image.png";
 import projectData from "../data/projects.json";
 import ProjectCard from "../components/ProjectCard";
-import {Project} from "../project";
+import {Project} from "../Project";
 
 function Home() {
   return (

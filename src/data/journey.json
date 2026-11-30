@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Undergraduate Studies",
+    "organization": "Northeastern University",
+    "location": "Boston, United States",
+    "period": "September 2016 - August 2020",
+    "description": "Bachelor of Science in Business Administration",
+    "category": "Education"
+  },
+  {
+    "id": 2,
+    "title": "Recruitment",
+    "organization": "PERSOL Singapore",
+    "location": "Singapore",
+    "period": "September 2021 - September 2023",
+    "description": "Spent two years working in recruitment in Singapore.",
+    "category": "Career"
+  },
+  {
+    "id": 3,
+    "title": "Tech Recruitment",
+    "organization": "PELOTON",
+    "location": "Tokyo, Japan",
+    "period": "October 2023 - December 2025",
+    "description": "Continued my career in recruitment, focusing on IT and SaaS recruitment in Japan.",
+    "category": "Career"
+  },
+  {
+    "id": 4,
+    "title": "Web Development Bootcamp",
+    "organization": "Le Wagon",
+    "location": "Tokyo, Japan",
+    "period": "March 2026 - September 2026",
+    "description": "Developed practical programming skils and gained hands-on experience building web applications using Ruby on Rails.",
+    "category": "Education"
+  },
+  {
+    "id": 5,
+    "title": "Graduate Studies",
+    "organization": "Boston University Metropolitan College",
+    "location": "Boston, United States",
+    "period": "March 2026 - Present",
+    "description": "Master of Science in Software Development",
+    "category": "Education"
+  }
+]

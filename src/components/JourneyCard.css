@@ -1,0 +1,49 @@
+.journey-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e3ef;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(16, 25, 56, 0.04);
+}
+
+.journey-card-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.journey-card-content h3 {
+  font-size: 22px;
+  color: #373580;
+  margin-bottom: 8px;
+}
+
+.journey-card-content h4 {
+  font-size: 16px;
+  color: #101938;
+  margin-bottom: 6px;
+}
+
+.journey-card-content p {
+  font-size: 14px;
+  color: #525c80;
+  margin-bottom: 0;
+}
+
+.journey-category {
+  background: #ecebff;
+  color: #373580;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 6px;
+}
+
+.journey-description {
+  font-size: 14px;
+  color: #525c80;
+  margin-bottom: 0;
+}
