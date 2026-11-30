@@ -33,7 +33,7 @@
     "id": 4,
     "title": "AI Tutor Assistant",
     "description": "An interactive web form with client-side validation.",
-    "category": "Academic",
+    "category": "Bootcamp",
     "technologies": ["JavaScript", "HTML", "CSS"],
     "image": "ai-tutor-assistant.png",
     "imageAlt": "Screenshot of AI Tutor Assistant Application",

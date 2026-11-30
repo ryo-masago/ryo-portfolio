@@ -2,7 +2,7 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 28px;
-  margin-top: 36px;
+  margin-top: 24px;
 }
 
 .project-image {
@@ -11,4 +11,36 @@
   width: 100%;
   object-fit: contain;
   border-bottom: 1px solid #e0e3ef;
+}
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.project-filters button {
+  background-color: transparent;
+  color: #373580;
+  border: 1px solid #373580;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.project-filters button:hover {
+  background-color: #ecebff;
+}
+
+.project-filters button.active {
+  background-color: #373580;
+  color: #ffffff;
+}
+
+.project-count {
+  color: #525c80;
+  font-size: 14px;
+  margin-top: 24px;
 }

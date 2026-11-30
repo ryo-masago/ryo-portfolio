@@ -12,7 +12,6 @@ function Journey() {
     if (selectedCategory === "All") {
       return true;
     }
-
     return journey.category === selectedCategory;
   });
 
