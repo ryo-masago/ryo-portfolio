@@ -15,7 +15,7 @@ function Projects() {
   });
 
   return (
-    <section className = "projects">
+    <div className = "projects">
       <div className = "page-heading">
         <h1>My Projects</h1>
         <p>A collection of projects I've built throughout my software development journey.</p>
@@ -56,7 +56,7 @@ function Projects() {
           <ProjectCard project = {project}/>
         ))}
       </div>
-    </section>
+    </div>
   );
 }
 

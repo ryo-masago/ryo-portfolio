@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "JavaScript",
+    "category": "Programming Languages",
+    "logo": "javascript-icon.webp"
+  },
+  {
+    "id": 2,
+    "name": "TypeScript",
+    "category": "Programming Languages",
+    "logo": "typescript-icon.png"
+  },
+  {
+    "id": 3,
+    "name": "Ruby",
+    "category": "Programming Languages",
+    "logo": "ruby-icon.png"
+  },
+  {
+    "id": 4,
+    "name": "HTML",
+    "category": "Frontend Development",
+    "logo": "html-icon.png"
+  },
+  {
+    "id": 5,
+    "name": "CSS",
+    "category": "Frontend Development",
+    "logo": "css-icon.png"
+  },
+  {
+    "id": 6,
+    "name": "React",
+    "category": "Frontend Development",
+    "logo": "react-icon.png"
+  },
+  {
+    "id": 7,
+    "name": "Rails",
+    "category": "Backend & Database",
+    "logo": "rails-icon.svg"
+  },
+  {
+    "id": 8,
+    "name": "SQL",
+    "category": "Backend & Database",
+    "logo": "sql-icon.png"
+  },
+  {
+    "id": 9,
+    "name": "Git",
+    "category": "Developer Tools",
+    "logo": "git-icon.webp"
+  },
+  {
+    "id": 10,
+    "name": "GitHub",
+    "category": "Developer Tools",
+    "logo": "github-icon.png"
+  },
+  {
+    "id": 11,
+    "name": "VS Code",
+    "category": "Developer Tools",
+    "logo": "vs-code-icon.webp"
+  },
+  {
+    "id": 12,
+    "name": "Vite",
+    "category": "Developer Tools",
+    "logo": "vite-icon.png"
+  },
+  {
+    "id": 13,
+    "name": "Python",
+    "category": "Programming Languages",
+    "logo": "python-icon.png"
+  }
+]

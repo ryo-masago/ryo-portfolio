@@ -1,0 +1,42 @@
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.skill-section {
+  padding: 32px 0;
+  border-bottom: 1px solid #e0e3ef;
+}
+
+.skill-section h2 {
+  font-size: 26px;
+  color: #101938;
+  margin: 0 0 24px;
+}
+
+.skill-section:last-child {
+  border-bottom: none;
+}
+
+.skill-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.skill-filters button {
+  background-color: transparent;
+  color: #373580;
+  border: 1px solid #373580;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.skill-filters button.active {
+  background-color: #373580;
+  color: #ffffff;
+}

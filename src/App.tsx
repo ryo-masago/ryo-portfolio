@@ -6,7 +6,7 @@ import About from "./pages/About";
 import Journey from "./pages/Journey";
 import Projects from "./pages/Projects";
 import Skills from "./pages/Skills";
-import LearningLab from "./pages/LearningLab";
+import Resume from "./pages/Resume";
 import Contact from "./pages/Contact";
 import {Routes, Route} from "react-router-dom";
 
@@ -23,7 +23,7 @@ function App() {
           <Route path = "/journey" element = {<Journey/>}/>
           <Route path = "/projects" element = {<Projects/>}/>
           <Route path = "/skills" element = {<Skills/>}/>
-          <Route path = "/learning-lab" element = {<LearningLab/>}/>
+          <Route path = "/resume" element = {<Resume/>}/>
           <Route path = "/contact" element = {<Contact/>}/>
         </Routes>
       </div>

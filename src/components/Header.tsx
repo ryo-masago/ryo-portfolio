@@ -18,7 +18,7 @@ function Header(props: HeaderProps) {
           <li><NavLink to = "/journey">My Journey</NavLink></li>
           <li><NavLink to = "/projects">My Projects</NavLink></li>
           <li><NavLink to = "/skills">Skills</NavLink></li>
-          <li><NavLink to = "/learning-lab">Learning Lab</NavLink></li>
+          <li><NavLink to = "/resume">Resume</NavLink></li>
           <li><NavLink to = "/contact">Contact</NavLink></li>
         </ul>
       </nav>
