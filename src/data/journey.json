@@ -6,7 +6,9 @@
     "location": "Boston, United States",
     "period": "September 2016 - August 2020",
     "description": "Bachelor of Science in Business Administration",
-    "category": "Education"
+    "category": "Education",
+    "logo": "northeastern-university-logo.png",
+    "current": false
   },
   {
     "id": 2,
@@ -15,7 +17,9 @@
     "location": "Singapore",
     "period": "September 2021 - September 2023",
     "description": "Spent two years working in recruitment in Singapore.",
-    "category": "Career"
+    "category": "Career",
+    "logo": "persol-singapore-logo.png",
+    "current": false
   },
   {
     "id": 3,
@@ -24,7 +28,9 @@
     "location": "Tokyo, Japan",
     "period": "October 2023 - December 2025",
     "description": "Continued my career in recruitment, focusing on IT and SaaS recruitment in Japan.",
-    "category": "Career"
+    "category": "Career",
+    "logo": "peloton-logo.png",
+    "current": false
   },
   {
     "id": 4,
@@ -33,7 +39,9 @@
     "location": "Tokyo, Japan",
     "period": "March 2026 - September 2026",
     "description": "Developed practical programming skils and gained hands-on experience building web applications using Ruby on Rails.",
-    "category": "Education"
+    "category": "Education",
+    "logo": "le-wagon-logo.svg",
+    "current": false
   },
   {
     "id": 5,
@@ -42,6 +50,8 @@
     "location": "Boston, United States",
     "period": "March 2026 - Present",
     "description": "Master of Science in Software Development",
-    "category": "Education"
+    "category": "Education",
+    "logo": "boston-university-logo.png",
+    "current": true
   }
 ]

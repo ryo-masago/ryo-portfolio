@@ -7,4 +7,5 @@ export interface Journey {
   description: string;
   category: string;
   logo?: string;
+  current?: boolean;
 }
