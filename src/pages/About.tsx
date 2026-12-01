@@ -22,12 +22,14 @@ function About() {
         <div className = "about-content">
           <h2>From working with people to building for people.</h2>
           <p>
-            I'm a software development graduate student at Boston University
-            Metropolitan College with a professional background in IT and SaaS recruitment.
+            Before getting into software development, I spent four years working in recruitment across
+            Japan and Singapore. Working with tech companies gave me a glimpse into how different products
+            and business operate, and I gradually became more interested in the technical side of the industry.
           </p>
           <p>
-            After spending four years working in recruitment in Japan and Singapore,
-            I decided to pursue a career in software development.
+            I decided to experience that side for myself. I completed a web development bootcamp in Tokyo while
+            continuing to pursue a master's degree in Software Development at Boston University Metropolitan College.
+            I'm now learning an entirely diffent skill set and putting what I learn into practice through my coursework and my own projects.
           </p>
           <Link to = "/journey" className = "primary-btn">Explore My Journey</Link>
         </div>
@@ -37,6 +39,7 @@ function About() {
       </div>
       <div className = "about-background">
         <h2>My Background</h2>
+        <img className = "world-map" src = {worldMap} alt = "World Map"/>
         <div className = "country-buttons">
           {countries.map(country => (
             <button
@@ -55,14 +58,6 @@ function About() {
             <p>{activeCountry.description}</p>
           </div>
         )}
-        <img className = "world-map" src = {worldMap} alt = "World Map"/>
-        <div className = "background-content">
-          <p>
-            I was born in Japan and grew up in Texas before going to borading school
-            in Switzerland. I moved to Boston, where I attended Northeastern University.
-            After spending two years in Singapore, I returned to Japan, where I'm currently based.
-          </p>
-        </div>
       </div>
       <div className = "about-hobby">
         <h2>Beyond the Code</h2>
@@ -74,8 +69,9 @@ function About() {
           <div className = "hobby-content">
             <h3>Football</h3>
             <p>
-              Having lived in different countries throught my life, football has always been my biggest passion.
-              No matter where I am, it gives me a way to connect with people from different cultures and backgrounds.
+              Outside of writing code, you'll almost certainly find me on a football pitch or watching a match.
+              I've played and followed the sport for as long as I can remember. It's my favorite way to stay active
+              and stay connected to a global community.
             </p>
           </div>
         </div>
