@@ -1,9 +1,6 @@
 import {Link} from "react-router-dom";
 import "./Home.css";
 import homeImage from "../assets/home-image.png";
-import projectData from "../data/projects.json";
-import ProjectCard from "../components/ProjectCard";
-import {Project} from "../Project";
 
 function Home() {
   return (
@@ -13,17 +10,20 @@ function Home() {
           <div className = "page-heading">
             <h1>Hi, I'm <span className = "home-name">Ryo</span>!</h1>
             <p>
-              I'm a software development graduate student at Boston University Metropolitan College
-              with a background in IT and SaaS recruitment.
+              I'm a software development student based in Tokyo, with a background in recruitment.<br></br><br></br>
+              My journey into coding has been an exciting change, and I'm enjoying the process of learning
+              how things work behind the scenes. Whether it's building something useful for everyday life or experimenting
+              with a new technology, I love seeing an idea gradually turn into something real.<br></br><br></br>
+              This website is a small collection of my experiences, projects, and everything I've been learning along the way.
             </p>
-          </div>
-          <div className = "home-actions">
-            <Link to = "/projects" className = "primary-btn">View My Projects →</Link>
-            <Link to = "/about" className = "secondary-btn">About Me</Link>
           </div>
         </div>
         <div className = "home-image">
           <img className = "home-code-editor" src = {homeImage} alt = "Code Editor"/>
+          <div className = "home-actions">
+            <Link to = "/projects" className = "primary-btn">View My Projects →</Link>
+            <Link to = "/about" className = "secondary-btn">About Me</Link>
+          </div>
         </div>
       </div>
       <div className = "home-journey">
