@@ -1,6 +1,11 @@
 import "./Contact.css";
 import {useState} from "react";
 import type {FormEvent} from "react";
+import emailIcon from "../assets/email-icon.png";
+import linkedinIcon from "../assets/linkedin-icon.png";
+import githubIcon from "../assets/github-icon.png";
+import locationIcon from "../assets/location-icon.png";
+import languagesIcon from "../assets/languages-icon.png";
 
 function Contact() {
   const [name, setName] = useState("");
@@ -71,7 +76,7 @@ function Contact() {
             <div className = "form-group">
               <label htmlFor = "email">Email</label>
               <input
-                type = "text"
+                type = "email"
                 id = "email"
                 name = "email"
                 placeholder = "Your email address"
@@ -100,26 +105,43 @@ function Contact() {
         <div className = "contact-sidebar">
           <div className = "contact-info-card">
             <h2>Connect with Me</h2>
+            <a className = "contact-detail contact-link" href = "mailto:ryo.masago.6@gmail.com">
+              <img className = "contact-icon" src = {emailIcon} alt = ""/>
+              <div className = "contact-text">
+                <h3>Email</h3>
+                <p>ryo.masago.6@gmail.com</p>
+              </div>
+            </a>
+            <a className = "contact-detail contact-link" href = "https://www.linkedin.com/in/ryo-masago/" target = "_blank">
+              <img className = "contact-icon" src = {linkedinIcon} alt = ""/>
+              <div className = "contact-text">
+                <h3>LinkedIn</h3>
+                <p>Connect with me on LinkedIn</p>
+              </div>
+            </a>
+            <a className = "contact-detail contact-link" href = "https://github.com/ryo-masago/" target = "_blank">
+              <img className = "contact-icon" src = {githubIcon} alt = ""/>
+              <div className = "contact-text">
+                <h3>GitHub</h3>
+                <p>Explore my repositories</p>
+              </div>
+            </a>
             <div className = "contact-detail">
-              <h3>Email</h3>
-              <a href = "mailto:ryo.masago.6@gmail.com">ryo.masago.6@gmail.com</a>
+              <img className = "contact-icon" src = {locationIcon} alt=""/>
+              <div className = "contact-text">
+                <h3>Location</h3>
+                <p>Tokyo, Japan</p>
+              </div>
             </div>
             <div className = "contact-detail">
-              <h3>LinkedIn</h3>
-              <a href = "https://www.linkedin.com/in/ryo-masago/" target = "_blank">Connect with me on LinkedIn</a>
-            </div>
-            <div className = "contact-detail">
-              <h3>GitHub</h3>
-              <a href = "https://github/com/ryo-masago/">Explore my repositories</a>
-            </div>
-            <div className = "contact-detail">
-              <h3>Location</h3>
-              <p>Tokyo, Japan</p>
-            </div>
-            <div className = "contact-detail">
-              <h3>Languages</h3>
-              <p>English</p>
-              <p>Japanese</p>
+              <img className = "contact-icon" src = {languagesIcon} alt=""/>
+              <div className = "contact-text">
+                <h3>Languages</h3>
+                <div className = "contact-languages">
+                  <span className = "english">English</span>
+                  <span className = "japanese">Japanese</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>

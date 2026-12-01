@@ -22,7 +22,7 @@ The website showcases my professional background, education, technical skills, p
 3. My Journey
 4. Skills
 5. Projects
-6. Learning Lab
+6. Resume
 7. Contact
 
 ## How to Run
