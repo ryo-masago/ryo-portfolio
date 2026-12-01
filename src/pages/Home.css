@@ -36,3 +36,98 @@
 .home-name {
   color: #2563eb;
 }
+
+.home-journey {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: center;
+  gap: 60px;
+  padding: 48px 0;
+  border-top: 1px solid #e0e3ef;
+}
+
+.home-story-label {
+  color: #373580;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.home-story h2 {
+  font-size: 32px;
+  color: #101938;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.home-story-description {
+  font-size: 16px;
+  color: #525c80;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.career-transition {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.transition-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  color: #525c80;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.arrow {
+  color: #9299b7;
+  font-size: 24px;
+}
+
+.currently-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e3ef;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 4px 12px rgba(16, 25, 56, 0.04);
+}
+
+.currently-card h2 {
+  font-size: 24px;
+  color: #101938;
+  margin: 0 0 12px;
+}
+
+.currently-item {
+  display: flex;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #e0e3ef;
+}
+
+.currently-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.currently-content span {
+  font-size: 12px;
+  color: #525c80;
+}
+
+.currently-content h3 {
+  font-size: 16px;
+  color: #101938;
+  margin: 4px 0;
+}
+
+.currently-content p {
+  font-size: 12px;
+  color: #525c80;
+  margin: 0;
+}
