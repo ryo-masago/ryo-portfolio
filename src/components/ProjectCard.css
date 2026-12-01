@@ -1,11 +1,14 @@
 .project-card {
   display: flex;
   flex-direction: column;
+  height: 640px;
   background-color: #ffffff;
   border: 1px solid #e0e3ef;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(16, 25, 56, 0.04);
   padding: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border 0.1s ease;
 }
 
 .project-card:hover {
@@ -14,17 +17,47 @@
   border: 2px solid #a5b4fc;
 }
 
+.project-image {
+  display: block;
+  height: 260px;
+  width: 100%;
+  object-fit: contain;
+}
+
 .project-card-content {
   display: flex;
   flex-direction: column;
   flex: 1;
   padding: 24px;
+  min-height: 0;
 }
 
-.project-category {
+.project-category-bootcamp {
   align-self: flex-start;
   background-color: #ecebff;
   color: #373580;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.project-category-personal {
+  align-self: flex-start;
+  background-color: #e0f2e9;
+  color: #237356;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.project-category-academic {
+  align-self: flex-start;
+  background-color: #d5f5ef;
+  color: #116b60;
   padding: 6px 12px;
   border-radius: 6px;
   font-size: 12px;
@@ -39,9 +72,14 @@
 }
 
 .project-card-content p {
+  flex: 1;
   font-size: 14px;
   color: #525c80;
-  margin-bottom: 20px;
+  margin: 0 0 20px;
+  line-height: 1.6;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #c3c5dc transparent;
 }
 
 .project-technologies {
@@ -55,7 +93,7 @@
   color: #373580;
   font-size: 12px;
   padding: 6px 12px;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 .project-links {
@@ -65,11 +103,26 @@
   border-top: 1px solid #e0e3ef;
   padding-top: 16px;
   margin-top: 20px;
+  min-height: 40px;
 }
 
 .project-links a {
+  display: inline-flex;
+  align-items: center;
   font-size: 14px;
   font-weight: bold;
-  color: #373580;
+  color: #000000;
   text-decoration: none;
+  gap: 6px;
+  transition: opacity 0.2s ease;
+}
+
+.project-links a:hover {
+  opacity: 0.5;
+}
+
+.project-icon {
+  filter: #373580;
+  width: 18px;
+  height: 18px;
 }

@@ -7,7 +7,7 @@ import {useState} from "react";
 
 function Journey() {
   const journeys: JourneyType[] = journeyData;
-  const [selectedCategory, setSelectedCategory] = useState<string>("All");
+  const [selectedCategory, setSelectedCategory] = useState("All");
   const filteredJourneys = journeys.filter((journey) => {
     if (selectedCategory === "All") {
       return true;

@@ -1,5 +1,7 @@
 import {Project} from "../Project";
 import "./ProjectCard.css";
+import githubIcon from "../assets/github-icon.png";
+import externalLinkIcon from "../assets/external-link-icon.png";
 
 interface ProjectCardProps {
   project: Project;
@@ -10,7 +12,7 @@ function ProjectCard(props: ProjectCardProps) {
     <div className = "project-card">
       {props.project.image && (<img className = "project-image" src = {`${process.env.PUBLIC_URL}/${props.project.image}`} alt = {props.project.imageAlt}/>)}
       <div className = "project-card-content">
-        <span className = "project-category">{props.project.category}</span>
+        <span className = {`project-category-${props.project.category.toLowerCase()}`}>{props.project.category}</span>
         <h3>{props.project.title}</h3>
         <p>{props.project.description}</p>
         <div className = "project-technologies">
@@ -19,8 +21,8 @@ function ProjectCard(props: ProjectCardProps) {
           ))}
         </div>
         <div className = "project-links">
-          {props.project.githubUrl && (<a href = {props.project.githubUrl} target = "_blank">Source Code</a>)}
-          {props.project.liveUrl && (<a href = {props.project.liveUrl} target = "_blank">Live Demo</a>)}
+          {props.project.githubUrl && (<a href = {props.project.githubUrl} target = "_blank"><img className = "project-icon" src = {githubIcon} alt = ""/>Source Code</a>)}
+          {props.project.liveUrl && (<a href = {props.project.liveUrl} target = "_blank"><img className = "project-icon" src = {externalLinkIcon} alt=""/>Live Demo</a>)}
         </div>
       </div>
     </div>

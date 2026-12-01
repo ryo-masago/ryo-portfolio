@@ -16,7 +16,7 @@
     "description": "A personal food log to keep track of dishes and serving history.",
     "category": "Personal",
     "technologies": ["React", "TypeScript", "HTML", "CSS"],
-    "image": "",
+    "image": "dishback.png",
     "imageAlt": "Screenshot of Dishback Application",
     "githubUrl": "https://github.com/ryo-masago/dishback"
   },

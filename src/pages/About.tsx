@@ -39,10 +39,6 @@ function About() {
             After spending two years in Singapore, I returned to Japan, where I'm currently based.
           </p>
         </div>
-        <div className = "background-languages">
-          <span>English</span>
-          <span>Japanese</span>
-        </div>
       </div>
       <div className = "about-hobby">
         <h2>Beyond the Code</h2>
@@ -52,7 +48,7 @@ function About() {
             <img className = "hobby-image" src = {footballImage} alt = "Ryo Playing Football"/>
           </div>
           <div className = "hobby-content">
-            <h3>Football (Soccer)</h3>
+            <h3>Football</h3>
             <p>
               Having lived in different countries throught my life, football has always been my biggest passion.
               No matter where I am, it gives me a way to connect with people from different cultures and backgrounds.
