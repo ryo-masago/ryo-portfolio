@@ -32,19 +32,20 @@ function Home() {
           <h2>From connecting people with technology to building technology for people.</h2>
           <p className = "home-story-description">
             After four years in technology recruitment, I decided to explore the other side of the industry.
-            I'm now developing the technical skills to build meaningul and practical cpplications.
+            I'm now developing the technical skills to build meaningul and practical applications.
           </p>
           <div className = "career-transition">
             <div className = "transition-step">
               <span>Recruitment</span>
+              <p>Where I started</p>
             </div>
-            <span className = "arrow">→</span>
             <div className = "transition-step">
               <span>Education</span>
+              <p>Making the change</p>
             </div>
-            <span className = "arrow">→</span>
             <div className = "transition-step">
               <span>Development</span>
+              <p>Looking ahead</p>
             </div>
           </div>
           <Link to = "/journey" className = "secondary-btn">Explore My Journey</Link>
@@ -53,29 +54,30 @@ function Home() {
           <h2>Currently</h2>
           <div className = "currently-item">
             <div className = "currently-content">
-              <span>Studying</span>
+              <span>// studying</span>
               <h3>Software Development</h3>
-              <p>Boston University Metropolitan College</p>
+              <p>Master's degree at Boston University Metropolitan College</p>
             </div>
           </div>
           <div className = "currently-item">
             <div className = "currently-content">
-              <span>Learning</span>
+              <span>// learning</span>
               <h3>Frontend Web Development</h3>
-              <p>React & TypeScript</p>
+              <p>Building with React and TypeScript</p>
             </div>
           </div>
           <div className = "currently-item">
             <div className = "currently-content">
-              <span>Building</span>
+              <span>// building</span>
               <h3>Web Applications</h3>
-              <p>Practical solutions to everyday problems.</p>
+              <p>Personal projects and coursework</p>
             </div>
           </div>
           <div className = "currently-item">
             <div className = "currently-content">
-              <span>Based in</span>
+              <span>// based in</span>
               <h3>Tokyo, Japan</h3>
+              <p>Back in Japan after years abroad</p>
             </div>
           </div>
         </div>
