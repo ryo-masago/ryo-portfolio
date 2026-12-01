@@ -77,3 +77,54 @@
   border-radius: 6px;
   font-size: 14px;
 }
+
+.about-hobby {
+  padding: 40px 0;
+  border-top: 1px solid #e0e3ef;
+}
+
+.about-hobby h2 {
+  font-size: 28px;
+  color: #101938;
+  margin-bottom: 12px;
+}
+
+.hobby-subheading {
+  font-size: 16px;
+  color: #525c80;
+  margin-bottom: 32px;
+}
+
+.hobby-container {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.hobby-section {
+  flex: 2;
+}
+
+.hobby-content {
+  flex: 3;
+}
+
+.hobby-content h3 {
+  font-size: 28px;
+  color: #101938;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hobby-content p {
+  font-size: 16px;
+  color: #525c80;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.hobby-image {
+  display: blocks;
+  width: 100%;
+  border-radius: 12px;
+}

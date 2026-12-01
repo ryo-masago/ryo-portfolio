@@ -2,6 +2,7 @@ import "./About.css";
 import {Link} from "react-router-dom";
 import aboutImage from "../assets/about-image.png";
 import worldMap from "../assets/about-world-map.png";
+import footballImage from "../assets/ryo-football.jpg";
 
 function About() {
   return (
@@ -41,6 +42,22 @@ function About() {
         <div className = "background-languages">
           <span>English</span>
           <span>Japanese</span>
+        </div>
+      </div>
+      <div className = "about-hobby">
+        <h2>Beyond the Code</h2>
+        <p className = "hobby-subheading">A glimpse into who I am outside of software development.</p>
+        <div className = "hobby-container">
+          <div className = "hobby-section">
+            <img className = "hobby-image" src = {footballImage} alt = "Ryo Playing Football"/>
+          </div>
+          <div className = "hobby-content">
+            <h3>Football (Soccer)</h3>
+            <p>
+              Having lived in different countries throught my life, football has always been my biggest passion.
+              No matter where I am, it gives me a way to connect with people from different cultures and backgrounds.
+            </p>
+          </div>
         </div>
       </div>
     </div>
