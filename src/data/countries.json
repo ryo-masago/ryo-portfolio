@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Japan",
+    "flag": "🇯🇵",
+    "title": "Japan",
+    "label": "className = 'my-roots'",
+    "description": "I was born in Japan and returned after spending most of my life overseas. I'm now based in Tokyo, where I'm pursuig my master's degree and beginning a new chapter in my career."
+  },
+  {
+    "id": 2,
+    "name": "United States",
+    "flag": "🇺🇸",
+    "title": "Texas & Boston",
+    "label": "className = 'childhood & university'",
+    "description": "I spent my early childhood growing up in Texas. After attending boarding school in Switzerland, I returned to the US to study at Northeastern University in Boston."
+  },
+  {
+    "id": 3,
+    "name": "Switzerland",
+    "flag": "🇨🇭",
+    "title": "Switzerland",
+    "label": "className = 'boarding-school'",
+    "description": "Attending international boarding school in Switzerland for 10 years gave me the opportunity to live and study alongside people from all over the world. It was an invaluable experience that broadened my perspective and taught me to adapt to different environments."
+  },
+  {
+    "id": 4,
+    "name": "Singapore",
+    "flag": "🇸🇬",
+    "title": "Singapore",
+    "label": "className = 'professional-experience'",
+    "description": "I spent two years working in recruitment in Singapore. Living and working in another international environment allowed me to experience different business cultures."
+  }
+]

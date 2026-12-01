@@ -3,8 +3,15 @@ import {Link} from "react-router-dom";
 import aboutImage from "../assets/about-image.png";
 import worldMap from "../assets/about-world-map.png";
 import footballImage from "../assets/ryo-football.jpg";
+import {useState} from "react";
+import {Country} from "../Country";
+import countryData from "../data/countries.json";
 
 function About() {
+  const countries: Country[] = countryData;
+  const [selectedCountry, setSelectedCountry] = useState("Japan");
+  const activeCountry = countries.find(country => country.name === selectedCountry);
+
   return (
     <div className = "about">
       <div className = "page-heading">
@@ -30,7 +37,24 @@ function About() {
       </div>
       <div className = "about-background">
         <h2>My Background</h2>
-        <p>The places and experiences that shaped who I am today.</p>
+        <div className = "country-buttons">
+          {countries.map(country => (
+            <button
+              className = {selectedCountry === country.name ? "country-btn active" : "country-btn"}
+              onClick = {() => setSelectedCountry(country.name)}
+            >
+              <span>{country.flag}</span>
+              {country.name}
+            </button>
+          ))}
+        </div>
+        {activeCountry && (
+          <div className = "country-details">
+            <span>{activeCountry.label}</span>
+            <h3>{activeCountry.title}</h3>
+            <p>{activeCountry.description}</p>
+          </div>
+        )}
         <img className = "world-map" src = {worldMap} alt = "World Map"/>
         <div className = "background-content">
           <p>
