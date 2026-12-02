@@ -43,10 +43,8 @@ function Contact() {
   }
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-
-    if (validateForm()) {
-      alert("Message successfully sent!")
+    if (!validateForm()) {
+      event.preventDefault();
     }
   }
 
@@ -59,7 +57,7 @@ function Contact() {
       <div className = "contact-container">
         <div className = "contact-form-card">
           <h2>Get in Touch</h2>
-          <form className = "contact-form" onSubmit = {handleSubmit} noValidate>
+          <form className = "contact-form" onSubmit = {handleSubmit} action = "https://formspree.io/f/xzernggz" method = "POST">
             <div className = "form-group">
               <label htmlFor = "name">Name</label>
               <input
