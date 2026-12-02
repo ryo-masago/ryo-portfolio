@@ -1,11 +1,11 @@
 import "./Contact.css";
 import {useState} from "react";
 import type {FormEvent} from "react";
-import emailIcon from "../assets/email-icon.png";
-import linkedinIcon from "../assets/linkedin-icon.png";
-import githubIcon from "../assets/github-icon.png";
-import locationIcon from "../assets/location-icon.png";
-import languagesIcon from "../assets/languages-icon.png";
+import emailIcon from "../assets/icons/email-icon.png";
+import linkedinIcon from "../assets/icons/linkedin-icon.png";
+import githubIcon from "../assets/icons/github-icon.png";
+import locationIcon from "../assets/icons/location-icon.png";
+import languagesIcon from "../assets/icons/languages-icon.png";
 
 function Contact() {
   const [name, setName] = useState("");

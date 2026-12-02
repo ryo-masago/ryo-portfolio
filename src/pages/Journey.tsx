@@ -1,6 +1,6 @@
 import "./Journey.css";
 import JourneyCard from "../components/JourneyCard";
-import type {Journey as JourneyType} from "../Journey";
+import {Journey as JourneyType} from "../types/Journey";
 import journeyData from "../data/journey.json";
 import {useState} from "react";
 

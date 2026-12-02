@@ -7,7 +7,7 @@
     "period": "September 2016 - August 2020",
     "description": "Graduated with a Bachelor's degree in Business Administration, developing a strong foundation in business operations, analytical thinking, and problem-solving.",
     "category": "Education",
-    "logo": "northeastern-university-logo.png",
+    "logo": "organizations/northeastern-university-logo.png",
     "current": false
   },
   {
@@ -18,7 +18,7 @@
     "period": "September 2021 - September 2023",
     "description": "Managed end-to-end recruitment processes for Japanese and Korean companies in Singapore.\n\nWorked closely with clients and candidates to understand business needs, identify suitable talent, and build professional relationships across different industries.",
     "category": "Career",
-    "logo": "persol-singapore-logo.png",
+    "logo": "organizations/persol-singapore-logo.png",
     "current": false
   },
   {
@@ -29,7 +29,7 @@
     "period": "October 2023 - December 2025",
     "description": "Specialized in recruitment for foreign tech companies in Japan, supporting hiring across both commercial and technical roles. Working closely with technology companies and professionals sparked my interest in software development and eventually motivated my career transition.",
     "category": "Career",
-    "logo": "peloton-logo.png",
+    "logo": "organizations/peloton-logo.png",
     "current": false
   },
   {
@@ -40,7 +40,7 @@
     "period": "March 2026 - September 2026",
     "description": "Completed a 24-week intensive web development bootcamp, gaining hands-on experience with Ruby on Rails, JavaScript, HTML, CSS, and PostgreSQL. Developed full-stack web applications while learning collaborative development and deployment.",
     "category": "Education",
-    "logo": "le-wagon-logo.svg",
+    "logo": "organizations/le-wagon-logo.svg",
     "current": false
   },
   {
@@ -51,7 +51,7 @@
     "period": "March 2026 - Present",
     "description": "Currently pursuing a Master's degree in Software Development to strengthen my technical knowledge and programming skills.",
     "category": "Education",
-    "logo": "boston-university-logo.png",
+    "logo": "organizations/boston-university-logo.png",
     "current": true
   }
 ]

@@ -1,6 +1,6 @@
 import "./Skills.css";
 import SkillCard from "../components/SkillCard";
-import type {Skill} from "../Skill";
+import {Skill} from "../types/Skill";
 import skillData from "../data/skills.json";
 import {useState} from "react";
 

@@ -1,4 +1,4 @@
-import type {Journey} from "../Journey";
+import type {Journey} from "../types/Journey";
 import "./JourneyCard.css";
 
 interface JourneyCardProps {

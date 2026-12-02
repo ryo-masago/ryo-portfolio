@@ -1,7 +1,7 @@
-import {Project} from "../Project";
+import {Project} from "../types/Project";
 import "./ProjectCard.css";
-import githubIcon from "../assets/github-icon.png";
-import externalLinkIcon from "../assets/external-link-icon.png";
+import githubIcon from "../assets/icons/github-icon.png";
+import externalLinkIcon from "../assets/icons/external-link-icon.png";
 
 interface ProjectCardProps {
   project: Project;

@@ -1,10 +1,10 @@
 import "./About.css";
 import {Link} from "react-router-dom";
-import aboutImage from "../assets/about-image.png";
-import worldMap from "../assets/about-world-map.png";
-import footballImage from "../assets/ryo-football.jpg";
+import aboutImage from "../assets/images/about-image.png";
+import worldMap from "../assets/images/about-world-map.png";
+import footballImage from "../assets/images/ryo-football.jpg";
 import {useState} from "react";
-import {Country} from "../Country";
+import {Country} from "../types/Country";
 import countryData from "../data/countries.json";
 
 function About() {

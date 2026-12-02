@@ -1,6 +1,6 @@
 import "./Projects.css";
 import ProjectCard from "../components/ProjectCard";
-import type {Project} from "../Project";
+import {Project} from "../types/Project";
 import projectData from "../data/projects.json";
 import {useState} from "react";
 

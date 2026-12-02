@@ -5,7 +5,7 @@
     "description": "A city-builder inspired note-taking app I developed during my coding bootcamp. Users can organize and explore their notes through interactive buildings and rooms, search for information, and interact with an AI assistant.",
     "category": "Bootcamp",
     "technologies": ["Ruby on Rails", "JavaScript", "HTML", "CSS"],
-    "image": "notebook-metropolis.png",
+    "image": "projects/notebook-metropolis.png",
     "imageAlt": "Notebook Metropolis Logo",
     "githubUrl": "https://github.com/ryo-masago/notebook-metropolis",
     "liveUrl": "https://www.notebookmetropolis.com/"
@@ -16,7 +16,7 @@
     "description": "A personal food log to keep track of dishes and serving history.",
     "category": "Personal",
     "technologies": ["React", "TypeScript", "HTML", "CSS"],
-    "image": "dishback.png",
+    "image": "projects/dishback.png",
     "imageAlt": "Screenshot of Dishback Application",
     "githubUrl": "https://github.com/ryo-masago/dishback"
   },
@@ -26,7 +26,7 @@
     "description": "An interactive web form with client-side validation.",
     "category": "Academic",
     "technologies": ["JavaScript", "HTML", "CSS"],
-    "image": "newsletter-form.png",
+    "image": "projects/newsletter-form.png",
     "imageAlt": "Screenshot of CS601 Newsletter Form"
   },
   {
@@ -35,7 +35,7 @@
     "description": "An interactive web form with client-side validation.",
     "category": "Bootcamp",
     "technologies": ["JavaScript", "HTML", "CSS"],
-    "image": "ai-tutor-assistant.png",
+    "image": "projects/ai-tutor-assistant.png",
     "imageAlt": "Screenshot of AI Tutor Assistant Application",
     "githubUrl": "https://github.com/ryo-masago/ai-tutor-assistant"
   },
@@ -45,7 +45,7 @@
     "description": "An interactive application that retrieves data from a JSON file and implements the HTML5 Drag-and-Drop API.",
     "category": "Academic",
     "technologies": ["JavaScript", "HTML", "CSS", "JSON"],
-    "image": "nfl-drag-and-drop.png",
+    "image": "projects/nfl-drag-and-drop.png",
     "imageAlt": "Screenshot of CS601 NFL Drag-and-Drop"
   }
 ]
