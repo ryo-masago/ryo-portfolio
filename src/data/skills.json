@@ -20,31 +20,31 @@
   {
     "id": 4,
     "name": "HTML",
-    "category": "Frontend Development",
+    "category": "Markup & Styling",
     "logo": "skills/html-icon.png"
   },
   {
     "id": 5,
     "name": "CSS",
-    "category": "Frontend Development",
+    "category": "Markup & Styling",
     "logo": "skills/css-icon.png"
   },
   {
     "id": 6,
     "name": "React",
-    "category": "Frontend Development",
+    "category": "Frameworks & Libraries",
     "logo": "skills/react-icon.png"
   },
   {
     "id": 7,
     "name": "Rails",
-    "category": "Backend & Database",
+    "category": "Frameworks & Libraries",
     "logo": "skills/rails-icon.svg"
   },
   {
     "id": 8,
     "name": "SQL",
-    "category": "Backend & Database",
+    "category": "Databases",
     "logo": "skills/sql-icon.png"
   },
   {

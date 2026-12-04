@@ -4,7 +4,7 @@
     "title": "Notebook Metropolis",
     "description": "A city-builder inspired note-taking app I developed during my coding bootcamp. Users can organize and explore their notes through interactive buildings and rooms, search for information, and interact with an AI assistant.",
     "category": "Bootcamp",
-    "technologies": ["Ruby on Rails", "JavaScript", "HTML", "CSS"],
+    "technologies": ["Ruby on Rails", "JavaScript", "Stimulus", "PostgreSQL", "HTML", "CSS", "AI/LLM"],
     "image": "projects/notebook-metropolis.png",
     "imageAlt": "Notebook Metropolis Logo",
     "githubUrl": "https://github.com/ryo-masago/notebook-metropolis",
@@ -34,7 +34,7 @@
     "title": "AI Tutor Assistant",
     "description": "An interactive web form with client-side validation.",
     "category": "Bootcamp",
-    "technologies": ["JavaScript", "HTML", "CSS"],
+    "technologies": ["Ruby on Rails", "JavaScript", "Stimulus", "PostgreSQL", "HTML", "CSS", "AI/LLM"],
     "image": "projects/ai-tutor-assistant.png",
     "imageAlt": "Screenshot of AI Tutor Assistant Application",
     "githubUrl": "https://github.com/ryo-masago/ai-tutor-assistant"

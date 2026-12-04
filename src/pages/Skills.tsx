@@ -7,7 +7,7 @@ import {useState} from "react";
 function Skills() {
   const skills: Skill[] = skillData;
   const [selectedCategory, setSelectedCategory] = useState("All");
-  const categories = ["Programming Languages", "Frontend Development", "Backend & Database", "Developer Tools"]
+  const categories = ["Programming Languages", "Markup & Styling", "Frameworks & Libraries", "Databases", "Developer Tools"]
   const filteredCategories = categories.filter((category) => {
     if (selectedCategory === "All") {
       return true;
@@ -38,17 +38,24 @@ function Skills() {
         </button>
         <button
           type = "button"
-          className = {selectedCategory === "Frontend Development" ? "active" : ""}
-          onClick = {() => setSelectedCategory("Frontend Development")}
+          className = {selectedCategory === "Markup & Styling" ? "active" : ""}
+          onClick = {() => setSelectedCategory("Markup & Styling")}
         >
-          Frontend Development
+          Markup & Styling
         </button>
         <button
           type = "button"
-          className = {selectedCategory === "Backend & Database" ? "active" : ""}
-          onClick = {() => setSelectedCategory("Backend & Database")}
+          className = {selectedCategory === "Frameworks & Libraries" ? "active" : ""}
+          onClick = {() => setSelectedCategory("Frameworks & Libraries")}
         >
-          Backend & Database
+          Frameworks & Libraries
+        </button>
+        <button
+          type = "button"
+          className = {selectedCategory === "Databases" ? "active" : ""}
+          onClick = {() => setSelectedCategory("Databases")}
+        >
+          Databases
         </button>
         <button
           type = "button"

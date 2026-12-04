@@ -17,13 +17,13 @@ function Home() {
               This website is a small collection of my experiences, projects, and everything I've been learning along the way.
             </p>
           </div>
-        </div>
-        <div className = "home-image">
-          <img className = "home-code-editor" src = {homeImage} alt = "Code Editor"/>
           <div className = "home-actions">
             <Link to = "/projects" className = "primary-btn">View My Projects →</Link>
             <Link to = "/about" className = "secondary-btn">About Me</Link>
           </div>
+        </div>
+        <div className = "home-image">
+          <img className = "home-code-editor" src = {homeImage} alt = "Code Editor"/>
         </div>
       </div>
       <div className = "home-journey">
@@ -48,7 +48,9 @@ function Home() {
               <p>Looking ahead</p>
             </div>
           </div>
-          <Link to = "/journey" className = "secondary-btn">Explore My Journey</Link>
+          <div className = "my-journey-button">
+            <Link to = "/journey" className = "secondary-btn">Explore My Journey</Link>
+          </div>
         </div>
         <div className = "currently-card">
           <h2>Currently</h2>
