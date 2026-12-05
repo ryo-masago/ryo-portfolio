@@ -32,7 +32,7 @@ function Home() {
           <h2>From connecting people with technology to building technology for people.</h2>
           <p className = "home-story-description">
             After four years in technology recruitment, I decided to explore the other side of the industry.
-            I'm now developing the technical skills to build meaningul and practical applications.
+            I'm now developing the technical skills to build meaningful and practical applications.
           </p>
           <div className = "career-transition">
             <div className = "transition-step">

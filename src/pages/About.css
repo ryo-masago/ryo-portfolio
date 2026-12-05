@@ -13,7 +13,7 @@
 .about-content h2 {
   font-size: 30px;
   color: #101938;
-  margin: 0 0 20px;
+  margin: 20px 0;
   line-height: 1.2;
   margin-top: 20px;
 }
@@ -176,8 +176,7 @@
   border-left: 4px solid #635bff;
   border-radius: 8px;
   padding: 24px;
-  min-height: 180px;
-  height: 200px;
+  min-height: 200px;
   box-shadow: 0 4px 12px rgba(16, 25, 56, 0.04);
   margin-bottom: 24px;
 }

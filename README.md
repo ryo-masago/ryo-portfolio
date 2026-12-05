@@ -15,8 +15,10 @@ The project combines various web development concepts covered throughout the sem
 - JavaScript
 - TypeScript
 - React
+- React Router
 - Git and GitHub
 - JSON
+- Formspree
 
 ## Website Pages
 
@@ -32,7 +34,7 @@ The project combines various web development concepts covered throughout the sem
 - Multi-page navigation using React Router
 - Reusable React components
 - Interactive country selection displaying different descriptions for each country
-- Chrnological education and professional experience timeline
+- Chronological education and professional experience timeline
 - Category filtering for journey timeline, projects, and skills
 - Dynamic content rendering using JSON files for countries, journey, projects, and skills
 - Projects and contact links
@@ -54,6 +56,9 @@ The project combines various web development concepts covered throughout the sem
 - Lucide (`https://lucide.dev/`)
 - FreeIcons (`https://freeicons.io/`)
 - Flaticon (`https://www.flaticon.com/`)
+
+### Fonts
+- Google Fonts (`https://fonts.google.com/`)
 
 ### Images
 - Raycast - Code editor image on the Home page (`https://www.ray.so/`)

@@ -60,13 +60,6 @@
   font-size: 12px;
 }
 
-.contact-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
-}
-
 .contact-detail {
   display: flex;
   align-items: center;
@@ -93,10 +86,6 @@
 
 .contact-detail p {
   color: #525c80;
-}
-
-.contact-detail a {
-  text-decoration: none;
 }
 
 .contact-languages {

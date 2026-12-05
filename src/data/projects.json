@@ -32,7 +32,7 @@
   {
     "id": 4,
     "title": "AI Tutor Assistant",
-    "description": "An interactive web form with client-side validation.",
+    "description": "An AI-powered study application that allows users to organize study materials by subject, ask questions through an AI tutor, and create customized practice tests.",
     "category": "Bootcamp",
     "technologies": ["Ruby on Rails", "JavaScript", "Stimulus", "PostgreSQL", "HTML", "CSS", "AI/LLM"],
     "image": "projects/ai-tutor-assistant.png",

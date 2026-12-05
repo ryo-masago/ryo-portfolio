@@ -24,12 +24,12 @@ function About() {
           <p>
             Before getting into software development, I spent four years working in recruitment across
             Japan and Singapore. Working with tech companies gave me a glimpse into how different products
-            and business operate, and I gradually became more interested in the technical side of the industry.
+            and businesses operate, and I gradually became more interested in the technical side of the industry.
           </p>
           <p>
             I decided to experience that side for myself. I completed a web development bootcamp in Tokyo while
             continuing to pursue a master's degree in Software Development at Boston University Metropolitan College.
-            I'm now learning an entirely diffent skill set and putting what I learn into practice through my coursework and my own projects.
+            I'm now learning an entirely different skill set and putting what I learn into practice through my coursework and my own projects.
           </p>
           <Link to = "/journey" className = "primary-btn">Explore My Journey</Link>
         </div>

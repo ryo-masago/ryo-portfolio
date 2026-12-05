@@ -52,7 +52,7 @@ function Contact() {
     <div className = "contact">
       <div className = "page-heading">
         <h1>Contact Me</h1>
-        <p>Let's connect and explore opportunities to work together!</p>
+        <p>Feel free to get in touch or connect with me online!</p>
       </div>
       <div className = "contact-container">
         <div className = "contact-form-card">
