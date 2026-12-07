@@ -8,6 +8,10 @@ The website showcases my professional background, education, technical skills, p
 
 The project combines various web development concepts covered throughout the semester to create a functional and interactive multi-page website.
 
+## Live Demo
+
+The website is hosted on Netlify: (`https://ryo-portfolio-j48a.netlify.app/`)
+
 ## Technologies Used
 
 - HTML5
@@ -19,6 +23,7 @@ The project combines various web development concepts covered throughout the sem
 - Git and GitHub
 - JSON
 - Formspree
+- Netlify
 
 ## Website Pages
 
