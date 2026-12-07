@@ -110,14 +110,14 @@ function Contact() {
                 <p>ryo.masago.6@gmail.com</p>
               </div>
             </a>
-            <a className = "contact-detail contact-link" href = "https://www.linkedin.com/in/ryo-masago/" target = "_blank">
+            <a className = "contact-detail contact-link" href = "https://www.linkedin.com/in/ryo-masago/" target = "_blank" rel = "noopener noreferrer">
               <img className = "contact-icon" src = {linkedinIcon} alt = ""/>
               <div className = "contact-text">
                 <h3>LinkedIn</h3>
                 <p>Connect with me on LinkedIn</p>
               </div>
             </a>
-            <a className = "contact-detail contact-link" href = "https://github.com/ryo-masago/" target = "_blank">
+            <a className = "contact-detail contact-link" href = "https://github.com/ryo-masago/" target = "_blank" rel = "noopener noreferrer">
               <img className = "contact-icon" src = {githubIcon} alt = ""/>
               <div className = "contact-text">
                 <h3>GitHub</h3>

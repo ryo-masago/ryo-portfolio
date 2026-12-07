@@ -56,28 +56,28 @@ function Home() {
           <h2>Currently</h2>
           <div className = "currently-item">
             <div className = "currently-content">
-              <span>// studying</span>
+              <span>{"// studying"}</span>
               <h3>Software Development</h3>
               <p>Master's degree at Boston University Metropolitan College</p>
             </div>
           </div>
           <div className = "currently-item">
             <div className = "currently-content">
-              <span>// learning</span>
+              <span>{"// learning"}</span>
               <h3>Frontend Web Development</h3>
               <p>Building with React and TypeScript</p>
             </div>
           </div>
           <div className = "currently-item">
             <div className = "currently-content">
-              <span>// building</span>
+              <span>{"// building"}</span>
               <h3>Web Applications</h3>
               <p>Personal projects and coursework</p>
             </div>
           </div>
           <div className = "currently-item">
             <div className = "currently-content">
-              <span>// based in</span>
+              <span>{"// based in"}</span>
               <h3>Tokyo, Japan</h3>
               <p>Back in Japan after years abroad</p>
             </div>

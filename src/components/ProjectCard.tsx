@@ -21,8 +21,8 @@ function ProjectCard(props: ProjectCardProps) {
           ))}
         </div>
         <div className = "project-links">
-          {props.project.githubUrl && (<a href = {props.project.githubUrl} target = "_blank"><img className = "project-icon" src = {githubIcon} alt = ""/>Source Code</a>)}
-          {props.project.liveUrl && (<a href = {props.project.liveUrl} target = "_blank"><img className = "project-icon" src = {externalLinkIcon} alt=""/>Live Demo</a>)}
+          {props.project.githubUrl && (<a href = {props.project.githubUrl} target = "_blank" rel = "noopener noreferrer"><img className = "project-icon" src = {githubIcon} alt = ""/>Source Code</a>)}
+          {props.project.liveUrl && (<a href = {props.project.liveUrl} target = "_blank" rel = "noopener noreferrer"><img className = "project-icon" src = {externalLinkIcon} alt=""/>Live Demo</a>)}
         </div>
       </div>
     </div>
